@@ -1,4 +1,4 @@
-# ISO-image
+# mech-prompt
 
 ## mech-prompt Skill
 
